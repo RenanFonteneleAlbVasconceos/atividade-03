@@ -12,4 +12,4 @@ número_inteiro = 16
 número_real = 1.72 
 texto = "Renan"
 valor_lógico = True
-print("número_inteiro, número_real, texto, valor_lógico")
+print(número_inteiro, número_real, texto, valor_lógico)
